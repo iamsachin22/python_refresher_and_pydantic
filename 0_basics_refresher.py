@@ -5,7 +5,6 @@ Run with: uv run 0_basics_refresher.py
 
 PYTHON BASIC TUTORIAL
 """
-
 # ==========================================
 # 1. VARIABLES & BASIC DATA TYPES
 # ==========================================
@@ -18,7 +17,6 @@ is_student = False      # Boolean (True or False)
 # f-strings let you embed variables directly inside strings
 print(f"--- 1. Variables ---")
 print(f"Name: {name}, Age: {age}, Height: {height}ft, Student: {is_student}\n")
-
 
 # ==========================================
 # 2. DATA STRUCTURES (COLLECTIONS)
@@ -83,7 +81,6 @@ while countdown > 0:
     print(f"T-minus {countdown}...")
     countdown -= 1  # Decrement by 1
 print("Liftoff!\n")
-
 
 # ==========================================
 # 5. FUNCTIONS
