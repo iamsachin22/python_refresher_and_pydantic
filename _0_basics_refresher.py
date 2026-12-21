@@ -1,7 +1,7 @@
 """
-0_basics_refresher.py
+_0_basics_refresher.py
 Intialize the UV: uv init
-Run with: uv run 0_basics_refresher.py
+Run with: uv run _0_basics_refresher.py
 
 PYTHON BASIC TUTORIAL
 """

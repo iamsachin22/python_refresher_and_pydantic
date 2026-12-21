@@ -1,7 +1,7 @@
 """
-2_oop_classes.py
+_2_oop_classes.py
 
-Run with: uv run 2_oop_classes.py
+Run with: uv run _2_oop_classes.py
 """
 
 # --- A class is a blueprint. An instance is one specific thing built from it. ---

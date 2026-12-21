@@ -1,7 +1,7 @@
 """
-6_fake_ai_call.py
+_6_fake_ai_call.py
 
-Run with: uv run 6_fake_ai_call.py
+Run with: uv run _6_fake_ai_call.py
 """
 
 from __future__ import annotations

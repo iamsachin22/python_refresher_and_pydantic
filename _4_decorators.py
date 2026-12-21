@@ -1,10 +1,10 @@
 """
-4_decorators.py
+_4_decorators.py
 
 A decorator is a gift wrapper: the function inside doesn't change, but
 the wrapper adds something extra every time the function gets called.
 
-Run with: uv run 4_decorators.py
+Run with: uv run _4_decorators.py
 """
 
 import functools

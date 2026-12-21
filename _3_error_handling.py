@@ -1,10 +1,10 @@
 """
-3_error_handling.py
+_3_error_handling.py
 
 try/except -- catching a problem on purpose instead of letting it crash
 your entire program.
 
-Run with: uv run 3_error_handling.py
+Run with: uv run _3_error_handling.py
 """
 
 # --- Without error handling, ANY unexpected problem stops everything. ---
